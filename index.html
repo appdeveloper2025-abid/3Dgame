@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABID FIGHTING ARENA - Created by ABID MEHMOOD</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <h1>ABID FIGHTING ARENA</h1>
+            <h2>Created by ABID MEHMOOD</h2>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+            <p>Loading Arena...</p>
+        </div>
+    </div>
+
+    <!-- Menu Screen -->
+    <div id="menu-screen" class="hidden">
+        <div class="menu-content">
+            <h1>ABID FIGHTING ARENA</h1>
+            <h2>Created by ABID MEHMOOD</h2>
+            <div class="menu-buttons">
+                <button id="start-game">START FIGHT</button>
+                <button id="controls-btn">CONTROLS</button>
+                <button id="credits-btn">CREDITS</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controls Screen -->
+    <div id="controls-screen" class="hidden">
+        <div class="menu-content">
+            <h2>CONTROLS</h2>
+            <div class="controls-grid">
+                <div class="control-item">
+                    <span class="key">W A S D</span>
+                    <span>Move</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">J</span>
+                    <span>Punch</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">K</span>
+                    <span>Kick</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">SPACE</span>
+                    <span>Block</span>
+                </div>
+            </div>
+            <button class="back-btn">BACK</button>
+        </div>
+    </div>
+
+    <!-- Credits Screen -->
+    <div id="credits-screen" class="hidden">
+        <div class="menu-content">
+            <h2>CREDITS</h2>
+            <div class="credits-content">
+                <h3>ABID FIGHTING ARENA</h3>
+                <p>Created by <strong>ABID MEHMOOD</strong></p>
+                <p>3D Models: Mixamo, Sketchfab</p>
+                <p>Sound Effects: Kenney.nl</p>
+                <p>Environment: Three.js Examples</p>
+                <p>Special thanks to the open source community</p>
+            </div>
+            <button class="back-btn">BACK</button>
+        </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen" class="hidden">
+        <div class="menu-content">
+            <h1 id="gameover-title">GAME OVER</h1>
+            <h2 id="gameover-message"></h2>
+            <p>Created by ABID MEHMOOD</p>
+            <div class="menu-buttons">
+                <button id="restart-game">FIGHT AGAIN</button>
+                <button id="menu-btn">MAIN MENU</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+        <div class="health-container">
+            <div class="player-health-bar">
+                <div class="health-fill" id="player-health"></div>
+                <span class="health-text">PLAYER</span>
+            </div>
+            <div class="versus">VS</div>
+            <div class="enemy-health-bar">
+                <div class="health-fill" id="enemy-health"></div>
+                <span class="health-text">ENEMY</span>
+            </div>
+        </div>
+        <div id="combo-counter" class="hidden">0</div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created by ABID MEHMOOD</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "./libs/three.module.js"
+            }
+        }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
